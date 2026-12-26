@@ -4,7 +4,7 @@ A shelf that holds a Dell OptiPlex 3080 Micro (182 x 178 x 36 mm) in the left ha
 
 ## Status
 
-Draft. It has not been printed yet.
+Printed and test-fitted on a Dell OptiPlex 3080 Micro.
 
 ## What is here
 

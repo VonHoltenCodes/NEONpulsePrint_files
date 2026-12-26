@@ -22,13 +22,10 @@ Each item folder holds:
 
 ## License
 
-The designs in this repository are licensed under
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/),
-with one exception, below. You may download, share, change and use these files for any purpose, as long as
-you credit NEONpulsePrint, link to the license, and say if you made changes. The full text is in [LICENSE](LICENSE).
-
-**The exception:** the NEON PULSE Print cat (the sphinx) and the NEON PULSE logos are our trademarks and our artwork. They are not part of the license. Some designs carry them. You may print those for
-your own use, but nobody else may sell anything that carries the cat or a logo: see [TRADEMARKS.md](TRADEMARKS.md).
+Everything in this repository is licensed under
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+You may download, share, change and use these files for any purpose, as long as you credit NEONpulsePrint,
+link to the license, and say if you made changes. The full text is in [LICENSE](LICENSE).
 
 ## Need a part that is not here?
 

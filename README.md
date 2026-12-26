@@ -1,0 +1,32 @@
+# NEONpulsePrint files
+
+Free 3D print files from NEON PULSE Print, the 3D printing side of NEON PULSE Techshop in Shorewood, IL.
+These are our own designs: parts for vintage electronics, rack and lab fittings, and things for everyday use.
+
+The shop is at [neonpulseprint.com](https://neonpulseprint.com/).
+
+## What is here
+
+| Item | Folder |
+|---|---|
+| [Test tile](calibration/test-tile/) | `calibration/test-tile` |
+| [Half-rack shelf for Dell OptiPlex 3080 Micro](parts/dell/optiplex-3080-micro/half-rack-shelf/) | `parts/dell/optiplex-3080-micro/half-rack-shelf` |
+| [Rack rail for wooden uprights](parts/generic/rack-rails/wood-mount-rail/) | `parts/generic/rack-rails/wood-mount-rail` |
+
+Each item folder holds:
+
+- `source/`: the model files (STL) and the script that makes them, when there is one
+- `sliced/`: `.gcode.3mf` files ready for a Bambu Lab X2D with a 0.4 mm nozzle, named with the filament
+- `preview.png`: a picture of the model
+- `README.md`: what it is, how it fits and how to print it
+
+## License
+
+Everything in this repository is licensed under
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+You may download, share, change and use these files for any purpose, as long as you credit NEONpulsePrint,
+link to the license, and say if you made changes. The full text is in [LICENSE](LICENSE).
+
+## Need a part that is not here?
+
+Email trent@neonpulsetechshop.com with the make and model of the unit and a photo of the part.

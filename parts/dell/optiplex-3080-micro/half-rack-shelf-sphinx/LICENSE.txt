@@ -1,0 +1,9 @@
+Half-rack shelf for Dell OptiPlex 3080 Micro, sphinx edition
+Copyright (c) 2026 NEONpulsePrint
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+You may download, share, change and use these files for any purpose, as long as
+you credit NEONpulsePrint, link to the license, and say if you made changes.
+Full license: https://creativecommons.org/licenses/by/4.0/legalcode
+SPDX-License-Identifier: CC-BY-4.0
+

@@ -11,7 +11,9 @@ The same files, with pictures and print notes, are at [neonpulseprint.com/prints
 |---|---|
 | [Test tile](calibration/test-tile/) | `calibration/test-tile` |
 | [Half-rack shelf for Dell OptiPlex 3080 Micro](parts/dell/optiplex-3080-micro/half-rack-shelf/) | `parts/dell/optiplex-3080-micro/half-rack-shelf` |
+| [Half-rack shelf for Dell OptiPlex 3080 Micro, sphinx edition](parts/dell/optiplex-3080-micro/half-rack-shelf-sphinx/) | `parts/dell/optiplex-3080-micro/half-rack-shelf-sphinx` |
 | [Rack rail for wooden uprights](parts/generic/rack-rails/wood-mount-rail/) | `parts/generic/rack-rails/wood-mount-rail` |
+| [Flat sphinx sign, glow in the dark](signs/neonpulse/sphinx-face-sign/) | `signs/neonpulse/sphinx-face-sign` |
 
 Each item folder holds:
 

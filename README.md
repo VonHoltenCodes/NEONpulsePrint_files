@@ -3,7 +3,7 @@
 Free 3D print files from NEON PULSE Print, the 3D printing side of NEON PULSE Techshop in Shorewood, IL.
 These are our own designs: parts for vintage electronics, rack and lab fittings, and things for everyday use.
 
-The shop is at [neonpulseprint.com](https://neonpulseprint.com/).
+The same files, with pictures and print notes, are at [neonpulseprint.com/prints](https://neonpulseprint.com/prints/). Most of them can also be [bought printed](https://neonpulseprint.com/shop/).
 
 ## What is here
 
@@ -26,6 +26,8 @@ Everything in this repository is licensed under
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 You may download, share, change and use these files for any purpose, as long as you credit NEONpulsePrint,
 link to the license, and say if you made changes. The full text is in [LICENSE](LICENSE).
+
+The NEON PULSE Print cat (the sphinx) and the NEON PULSE logos are our trademarks and our artwork. They are not part of the license. Nobody else may sell anything that carries them: see [TRADEMARKS.md](TRADEMARKS.md).
 
 ## Need a part that is not here?
 

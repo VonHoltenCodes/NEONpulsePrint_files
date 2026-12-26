@@ -3,7 +3,7 @@
 Free 3D print files from NEON PULSE Print, the 3D printing side of NEON PULSE Techshop in Shorewood, IL.
 These are our own designs: parts for vintage electronics, rack and lab fittings, and things for everyday use.
 
-The shop is at [neonpulseprint.com](https://neonpulseprint.com/).
+The same files, with pictures and print notes, are at [neonpulseprint.com/prints](https://neonpulseprint.com/prints/). Most of them can also be [bought printed](https://neonpulseprint.com/shop/).
 
 ## What is here
 

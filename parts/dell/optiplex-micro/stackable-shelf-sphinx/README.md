@@ -18,6 +18,7 @@ One shelf has been printed in PLA. The fit between stacked shelves has been chec
 - The PC slides in from the front. The front and back are open, the floor is slotted, and air passes through the ears, eyes and gaps in the sides.
 - Pegs have 0.3 mm clearance on each side.
 - Recesses under the floor take 12 mm stick-on rubber feet for the bottom shelf.
+- Optional: [glow-in-the-dark ears and eyes](../stackable-shelf-sphinx-glow/) plug in from the inside, with no change to the shelf.
 
 ## Printing
 

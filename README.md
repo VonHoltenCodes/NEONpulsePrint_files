@@ -14,6 +14,8 @@ The same files, with pictures and print notes, are at [neonpulseprint.com/prints
 | [Half-rack shelf for Dell OptiPlex 3080 Micro, sphinx edition](parts/dell/optiplex-3080-micro/half-rack-shelf-sphinx/) | `parts/dell/optiplex-3080-micro/half-rack-shelf-sphinx` |
 | [Stackable shelf for Dell OptiPlex 3080 and 3090 Micro, sphinx edition](parts/dell/optiplex-micro/stackable-shelf-sphinx/) | `parts/dell/optiplex-micro/stackable-shelf-sphinx` |
 | [Glow-in-the-dark ears and eyes for the stackable sphinx shelf](parts/dell/optiplex-micro/stackable-shelf-sphinx-glow/) | `parts/dell/optiplex-micro/stackable-shelf-sphinx-glow` |
+| [Sphinx top cap for the OptiPlex Micro stack](parts/dell/optiplex-micro/stackable-top-cap-sphinx/) | `parts/dell/optiplex-micro/stackable-top-cap-sphinx` |
+| [Glow-in-the-dark ears, eyes and nose for the sphinx top cap](parts/dell/optiplex-micro/stackable-top-cap-sphinx-glow/) | `parts/dell/optiplex-micro/stackable-top-cap-sphinx-glow` |
 | [Rack rail for wooden uprights](parts/generic/rack-rails/wood-mount-rail/) | `parts/generic/rack-rails/wood-mount-rail` |
 | [Flat sphinx sign, glow in the dark](signs/neonpulse/sphinx-face-sign/) | `signs/neonpulse/sphinx-face-sign` |
 

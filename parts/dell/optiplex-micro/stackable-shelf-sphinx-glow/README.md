@@ -4,7 +4,7 @@ Six small plug-in pieces that fill the ears and eyes of the [stackable OptiPlex 
 
 ## Status
 
-Designed and sliced. The fit has been checked in CAD, and these pieces have not been printed yet. Try one before you push in all six.
+Printed in glow PLA and test-fitted in a printed shelf. Printers vary a little, so try one before you push in all six.
 
 ## What is here
 

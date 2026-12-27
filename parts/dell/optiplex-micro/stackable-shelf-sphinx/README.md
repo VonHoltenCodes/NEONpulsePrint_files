@@ -4,7 +4,7 @@ A desktop shelf that holds one Dell OptiPlex 3080 or 3090 Micro (182 x 178.56 x 
 
 ## Status
 
-Printed in PLA and test-fitted, with and without the [glow ears and eyes](../stackable-shelf-sphinx-glow/). The fit between stacked shelves has been checked in CAD.
+Printed in PLA and test-fitted, with and without the [glow ears and eyes](../stackable-shelf-sphinx-glow/). Two shelves have been stacked and fit well.
 
 ## What is here
 

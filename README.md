@@ -19,6 +19,7 @@ The same files, with pictures and print notes, are at [neonpulseprint.com/prints
 | [Glow-in-the-dark face for the stackable SSD shelf](parts/dell/optiplex-micro/stackable-ssd-nas-glow/) | `parts/dell/optiplex-micro/stackable-ssd-nas-glow` |
 | [Sphinx top cap for the OptiPlex Micro stack](parts/dell/optiplex-micro/stackable-top-cap-sphinx/) | `parts/dell/optiplex-micro/stackable-top-cap-sphinx` |
 | [Glow-in-the-dark ears, eyes and nose for the sphinx top cap](parts/dell/optiplex-micro/stackable-top-cap-sphinx-glow/) | `parts/dell/optiplex-micro/stackable-top-cap-sphinx-glow` |
+| [Tissue box cover with remote control holder](parts/generic/household/tissue-box-remote-holder/) | `parts/generic/household/tissue-box-remote-holder` |
 | [Rack rail for wooden uprights](parts/generic/rack-rails/wood-mount-rail/) | `parts/generic/rack-rails/wood-mount-rail` |
 | [Flat sphinx sign, glow in the dark](signs/neonpulse/sphinx-face-sign/) | `signs/neonpulse/sphinx-face-sign` |
 

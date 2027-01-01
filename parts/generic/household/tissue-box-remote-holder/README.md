@@ -4,7 +4,7 @@ A scalloped cover that drops over a flat tissue box, with a lift-off lid and fou
 
 ## Status
 
-Printed in white PETG with a wood PLA lid. The lid fits.
+Printed and put together in white PETG with a wood PLA lid. The lid fits and the two halves hold solidly without glue.
 
 ## What is here
 
@@ -17,7 +17,7 @@ Printed in white PETG with a wood PLA lid. The lid fits.
 
 - Put together it is 12-1/4 x 5-3/8 x 4 in.
 - Made for flat tissue boxes up to 9 x 4-3/4 in and 3-3/4 in tall. Measure yours first.
-- Stand the remote side on the table and slide the tissue side down over its two keys. The keys are made to hold it without glue. For a permanent joint, add a little two-part epoxy.
+- You need a rubber mallet and a flat, solid surface. Stand the remote side on it, start the tissue side on the two keys, and tap it down with the mallet until the bottoms are level. It is a tight fit and holds without glue. Do this before you put in the tissue box or the lid.
 - Lift the cover off to change the tissue box.
 - Each slot is 2-1/4 x 1-1/8 in. The back two are 3-3/4 in deep for tall remotes, the front two about 2-3/8 in.
 
